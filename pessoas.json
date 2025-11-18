@@ -1,0 +1,23 @@
+[
+    {
+        "nome": "Felipe",
+        "descricao": "Desenvolvedor Front-End"
+    },
+
+    {
+        "nome": "Marcos Pedro",
+        "descricao": "Desenvolvedor back-End"
+    },
+    {
+        "nome": "Maria Helena",
+        "descricao": "Desenvolvedor back-End"
+    },
+    {
+        "nome": "Mario Fernandes",
+        "descricao": "UI/UX Design"
+    },
+    {
+        "nome": "Jose Smith",
+        "descricao": " Banco de dados"
+    }
+]
